@@ -20,7 +20,8 @@ This page consolidates all deliverables, documents, and setup instructions for t
 
 ## Overview
 
-This project provides a comprehensive database schema and Flask API backend for managing fractionalized real-world assets, developed for **Provision-it**. The system enables tracking, trading, and reporting of asset fractions at scale with **functionality and scalability** in mind.
+This project implements a proof-of-concept schema and system for **fractionalised ownership of real-world assets**.
+It supports asset creation, fraction trading, valuation tracking, and historical ledger views.
 
 ### Key Features
 
@@ -509,39 +510,3 @@ FLASK_PORT=5002
 ---
 
 *This wiki provides comprehensive documentation for the Provision-it fractionalized real-world assets database schema project. For specific implementation details, refer to the source code and individual documentation files.*
----
-
-## 🧩 Project Overview
-
-This project implements a proof-of-concept schema and system for **fractionalised ownership of real-world assets**.
-It supports asset creation, fraction trading, valuation tracking, and historical ledger views.
-
----
-
-## 📦 Deliverables Summary
-
-| Category | Item | Location |
-|-----------|------|----------|
-| **Documentation** | [Handover Guide (PDF)](../Document/handover_guide.pdf) | `/Document/handover_guide.pdf` |
-|  | [ER Diagram](../Document/ER_diagram.png) | Database overview |
-|  | [Deployment Instructions](../Document/Deployment.md) | Setup & run guide |
-|  | [User Manual](./Document/user_manual.pdf) | For client usage |
-| **Codebase** | [Backend Folder](./app) | Flask application & models |
-|  | [Frontend Folder](./frontend) | UI templates & components |
-| **Testing** | [Unit Tests](./test/tests/unit) | pytest suite |
-|  | [Integration Tests](./test/tests/integration) | multi functional behaviour |
-|  | [E2E Tests](./test/tests/E2E) | Playwright tests |
-|  | [Jest Tests](./test/tests/Jest) | Jest JavaScript tests |
-|  | [Infrastructure Tests](./test/tests/infrastructure) | database tests |
-
----
-
-## ⚙️ Deployment Steps (Summary)
-
-1. Clone the repo  
-   ```bash
-   git clone https://github.com/<your-org>/<repo>.git
-   cd Provision-it
-   ```
-
-For full details, see the [Deployment Instructions](https://github.com/Evelyn-0yi/Provision-it/blob/development2/Document/Deployment.md).
