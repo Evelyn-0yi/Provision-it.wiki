@@ -172,7 +172,7 @@ Provision-it_forked/
 │   │   └── unit/               # Unit tests
 │   └── test_database/          # Testing database utilities
 ├── Document/                   # Documentation
-│   ├── Deployment.md           # Deployment guide
+│   ├── SetUp.md                # SetUp guide
 │   ├── API_DOCUMENTATION.md    # API documentation
 │   └── ER_diagram.png          # Database schema diagram
 ├── schema_postgres.sql         # Main database schema
@@ -316,7 +316,7 @@ python run_tests.py --verbose           # With more details
 
 ## Deployment
 
-### Development Deployment
+### SetUp
 
 1. **Environment Setup**
    ```bash
