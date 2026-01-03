@@ -32,6 +32,12 @@ It supports asset creation, fraction trading, valuation tracking, and historical
 - **Asset Valuation**: Reporting for both whole and fractional valuations
 - **Platform Management**: Manager roles for asset approval and fraction management
 
+If you want to explore the system without local setup, you can access the deployed frontend here:
+
+👉 **https://front-end-lo3k.onrender.com**
+
+This interface provides a lightweight UI for interacting with the backend APIs, viewing assets, fractions, ownership states, and validating end-to-end system behaviour.
+
 ---
 
 ## Problem Statement
